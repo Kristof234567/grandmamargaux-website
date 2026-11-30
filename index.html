@@ -3,170 +3,172 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Digital Landlord · Grandma Margaux</title>
-<meta name="description" content="Grow a faceless AI YouTube channel that pays you rent. 12 chapters, 6 bonuses, real numbers, no fake income screenshots. By Grandma Margaux, 99.">
-<meta property="og:title" content="The Digital Landlord · Grandma Margaux">
-<meta property="og:description" content="No face. No camera. No editor. A YouTube channel that pays you rent, step by step.">
-<meta property="og:image" content="https://grandmamargaux.com/cover.jpg">
+<title>Grandma Margaux · Dating advice from a 99-year-old</title>
+<meta name="description" content="Tired of dating apps? Two simple field guides by Grandma Margaux, 99: Say Hello (for men) and Worth Keeping (for women). Read the first 3 chapters free.">
+<meta property="og:title" content="Dating advice from a 99-year-old grandma">
+<meta property="og:description" content="Stop swiping. Start living. Read the first 3 chapters free.">
+<meta property="og:image" content="https://grandmamargaux.com/say-hello-inside.jpg">
 <meta property="og:url" content="https://grandmamargaux.com/">
 <link rel="canonical" href="https://grandmamargaux.com/">
 <link rel="icon" href="cover.jpg">
-<link rel="stylesheet" href="style.css">
+<style>
+@font-face{font-family:Playfair;src:url(playfair-display-latin-400-normal.woff2)}
+@font-face{font-family:Lato;src:url(lato-latin-400-normal.woff2)}
+@font-face{font-family:Lato;src:url(lato-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Cormorant;src:url(cormorant-garamond-latin-500-italic.woff2);font-style:italic}
+:root{--navy:#14283F;--navy2:#1F3A5F;--gold:#C29A4B;--wine:#4E1A27;--wine2:#7A2E3E;--rose:#B9855E;--ivory:#FBF8F4;--ink:#22221f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Lato,system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:18px;line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Playfair,Georgia,serif;font-weight:400;line-height:1.12;margin:0}
+.k{font-weight:700;letter-spacing:.22em;font-size:12px;text-transform:uppercase}
+nav{padding:18px 0}
+.navin{display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:Playfair;font-size:22px;text-decoration:none}
+.navin .links a{margin-left:18px;font-size:15px;text-decoration:none;opacity:.75}
+/* hero */
+.hero{text-align:center;padding:40px 0 30px}
+.hero h1{font-size:clamp(40px,7vw,72px);color:var(--ink)}
+.hero .sub{font-size:clamp(19px,2.6vw,24px);margin:16px auto 0;max-width:620px;color:#444}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:38px 0 10px}
+.card{border-radius:22px;color:#fff;text-decoration:none;display:flex;align-items:center;gap:20px;padding:26px 26px;transition:transform .15s;text-align:left}
+.card:hover{transform:translateY(-3px)}
+.card img{width:120px;border-radius:8px;box-shadow:0 10px 25px rgba(0,0,0,.3)}
+.card.m{background:var(--navy)}.card.w{background:var(--wine)}
+.card .who{font-size:15px;opacity:.8;font-weight:700;letter-spacing:.15em}
+.card h2{font-size:34px;margin:6px 0;color:#fff!important}
+.card p{margin:0;font-size:17px;opacity:.9}
+.card .go{margin-top:12px;display:inline-block;background:#fff;color:var(--ink);font-weight:700;font-size:15px;padding:8px 16px;border-radius:30px}
+.free{font-size:16px;color:#555;margin-top:12px}
+/* trust */
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;padding:22px 0 8px;font-size:15px;color:#555}
+/* sections */
+section{padding:70px 0}
+.book.m{background:#EEF1F5}.book.w{background:#F7ECEA}
+.two{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center}
+.book h2{font-size:clamp(32px,4.4vw,48px);margin:10px 0 18px}
+.book.m h2{color:var(--navy)}.book.w h2{color:var(--wine)}
+.book.m .k{color:var(--gold)}.book.w .k{color:var(--rose)}
+.pain{list-style:none;padding:0;margin:0 0 22px}
+.pain li{padding:8px 0 8px 34px;position:relative;font-size:19px}
+.pain li:before{content:"✕";position:absolute;left:0;color:#c0392b;font-weight:700}
+.gain li:before{content:"✓";color:#2e8b57}
+.whatif{font-family:Cormorant,Georgia,serif;font-style:italic;font-size:27px;line-height:1.3;margin:8px 0 22px}
+.m .whatif{color:var(--navy2)}.w .whatif{color:var(--wine2)}
+.inside img{width:100%;border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.18)}
+.price{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:20px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:15px 26px;border-radius:40px;font-size:17px}
+.m .btn.buy{background:var(--navy);color:#fff}.w .btn.buy{background:var(--wine);color:#fff}
+.btn.ghost{border:2px solid currentColor}
+.m .btn.ghost{color:var(--navy)}.w .btn.ghost{color:var(--wine)}
+.small{font-size:14px;color:#666;margin-top:10px}
+/* margaux */
+.me{background:#fff}
+.me img{width:100%;max-width:330px;mix-blend-mode:multiply;display:block;margin:0 auto}
+.me h2{font-size:clamp(30px,4vw,42px);margin-bottom:16px}
+.me .sig{font-family:Cormorant,Georgia,serif;font-style:italic;font-size:32px;color:var(--navy2)}
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.fact{background:#fff;border-radius:16px;padding:22px;border:1px solid #eee}
+.fact b{display:block;font-family:Playfair;font-size:40px;font-weight:400;color:var(--navy)}
+.fact span{font-size:15px;color:#555}
+.fact a{font-size:12px;color:#888}
+/* faq */
+.faq details{background:#fff;border-radius:14px;padding:18px 22px;margin-bottom:12px;border:1px solid #eee}
+.faq summary{font-weight:700;cursor:pointer;font-size:18px}
+.faq p{margin:10px 0 0;color:#444}
+footer{background:#1b1b1b;color:#bbb;padding:36px 0;font-size:14px}
+footer .row{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between}
+footer a{color:#ddd;margin-right:16px}
+@media(max-width:820px){.pick,.two,.facts{grid-template-columns:1fr}.card img{width:90px}.navin .links{display:none}section{padding:50px 0}.inside{order:-1}}
+</style>
 </head>
 <body>
-<div class="bar"><b>The rules get harder on 1 February 2027.</b> Get in before they do.</div>
-<nav><div class="wrap"><div class="navin">
- <a class="logo" href="#top">Grandma Margaux</a>
- <div class="links"><a href="#inside">What's inside</a><a href="#deadline">The deadline</a><a href="#faq">Questions</a><a class="btn gold sm" href="#buy">Get the book</a></div>
-</div></div></nav>
 
-<header class="hero" id="top"><div class="wrap herogrid">
- <div>
-  <div class="kick">Grandma Margaux, 99, presents</div>
-  <h1>The Digital Landlord</h1>
-  <p class="lede big">Make a YouTube channel that pays you.<br>No face. No camera. No editor.</p>
-  <p class="quote">"I own twelve buildings, darling. Your channel is the thirteenth."</p>
-  <div class="ctas"><a class="btn gold" href="#buy">Get the book · $299.99 →</a><a class="btn ghost" href="#sample">Read a page first</a></div>
-  <div class="meta">12 chapters · 6 bonuses · one payment · instant PDF</div>
+<nav><div class="wrap navin"><a class="logo" href="#top">Grandma Margaux</a>
+<div class="links"><a href="#men">For men</a><a href="#women">For women</a><a href="#faq">Questions</a></div></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+ <div class="k" style="color:var(--gold)">Grandma Margaux, 99</div>
+ <h1 style="margin-top:12px">Tired of dating apps?</h1>
+ <p class="sub">A 99-year-old grandma shows you how to meet someone real. Step by step. In plain words.</p>
+
+ <div class="pick">
+  <a class="card m" href="#men"><img src="say-hello.jpg" alt="Say Hello book cover">
+   <div><div class="who">I'M A MAN</div><h2>Say Hello</h2><p>Talk to a woman you like. Without freezing.</p><span class="go">Show me →</span></div></a>
+  <a class="card w" href="#women"><img src="worth-keeping.jpg" alt="Worth Keeping book cover">
+   <div><div class="who">I'M A WOMAN</div><h2>Worth Keeping</h2><p>Spot the boys. Keep the good man.</p><span class="go">Show me →</span></div></a>
  </div>
- <div class="heroimg"><img src="cover.jpg" alt="Grandma Margaux in a black velvet gown and emerald necklace"><span class="tag">Collecting rent since 1952</span></div>
+ <p class="free">🎁 The first 3 chapters of each book are free.</p>
+ <div class="trust"><span>📖 PDF, yours to keep</span><span>📚 Real research, with sources</span><span>🚫 No tricks, no pick-up lines</span><span>💌 One payment, no subscription</span></div>
 </div></header>
 
-<div class="strip"><div class="wrap"><span>🎥 No face needed</span><span>🤖 AI does the boring part</span><span>📊 Real numbers, dated Nov 2026</span><span>🚫 No fake income screenshots</span></div></div>
-
-<section><div class="wrap two">
- <div><div class="kick">The problem</div><h2>Everyone says "start a faceless channel." Nobody tells you the rules.</h2></div>
- <div class="simple">
-  <p><b>YouTube stopped paying for lazy AI videos.</b> In July 2026 it spelled out which videos get no money.</p>
-  <p><b>Most "faceless" courses still teach those videos.</b> Copy them and you're cooked.</p>
-  <p><b>This book shows what still gets paid.</b> Step by step. In plain English.</p>
- </div>
-</div></section>
-
-<section id="deadline" class="dark"><div class="wrap">
- <div class="kick">The deadline</div><h2>To get paid, you need watch hours. On 1 February 2027 you'll need twice as many.</h2>
- <div class="vs">
-  <div class="vsc"><div class="vsh">Now</div><div class="vsn">4,000</div><p>watch hours in 12 months<br>or 10 million Shorts views in 90 days<br>+ 1,000 subscribers</p></div>
-  <div class="vsc hard"><div class="vsh">From 1 Feb 2027</div><div class="vsn">8,000</div><p>watch hours in 12 months<br>or 20 million Shorts views in 90 days<br>+ 1,000 subscribers</p></div>
- </div>
- <p class="lede" style="color:#EFE8D6;margin-top:28px">Channels already in by then keep their place. <b>The book includes a 90-day sprint plan</b> to help you get there first. No promise you will. Just the best plan we know.</p>
- <p class="note" style="color:#bfb8a4">Source: YouTube Partner Program eligibility, checked November 2026.</p>
-</div></section>
-
-<section id="inside"><div class="wrap">
- <div class="kick">What's inside</div><h2>12 chapters. One building.</h2>
- <p class="lede" style="max-width:760px;margin-top:14px">Each chapter: one rule, one job to do, one page to fill in.</p>
- <div class="chaps">
-  <div class="chap"><div class="n">1</div><h3>Pick the right street</h3><p>Some topics pay 10x more than others. Pick a good one.</p></div>
-  <div class="chap"><div class="n">2</div><h3>The building permit</h3><p>Set up your channel safely, so nobody can take it away.</p></div>
-  <div class="chap"><div class="n">3</div><h3>Steal the blueprint</h3><p>Find the videos people already love. Make yours better.</p></div>
-  <div class="chap"><div class="n">4</div><h3>Stay inside the rules</h3><p>20 questions that keep your videos paid. Unique to this book.</p></div>
-  <div class="chap"><div class="n">5</div><h3>Scripts that hold attention</h3><p>Make people watch to the end. Plus 30 hook templates.</p></div>
-  <div class="chap"><div class="n">6</div><h3>No face, no problem</h3><p>AI voices and pictures that don't look cheap. Real prices.</p></div>
-  <div class="chap"><div class="n">7</div><h3>Fire your editor</h3><p>Let AI do the editing chores. Know your real cost per video.</p></div>
-  <div class="chap"><div class="n">8</div><h3>Going viral</h3><p>Titles and thumbnails people click. The first 48 hours.</p></div>
-  <div class="chap"><div class="n">9</div><h3>One video, five doors</h3><p>Turn one video into Shorts, TikToks and Trial Reels.</p></div>
-  <div class="chap"><div class="n">10</div><h3>Getting paid</h3><p>Ads, sponsors, affiliate links. A sponsor email you can copy.</p></div>
-  <div class="chap"><div class="n">11</div><h3>The rent ledger</h3><p>Write down your real numbers. Yours, not a stranger's.</p></div>
-  <div class="chap"><div class="n">12</div><h3>Beyond rent</h3><p>Turn your channel into a product. Know what it's worth.</p></div>
- </div>
- <h3 style="margin-top:56px">Plus 6 bonuses</h3>
- <div class="bonus">
-  <span>🏃 90-day sprint plan</span><span>💬 100 Claude prompts</span><span>🪝 30 hook templates</span><span>🧭 Topic scoring sheet</span><span>📒 Rent ledger spreadsheet</span><span>✅ Per-video checklist</span>
- </div>
-</div></section>
-
-<section id="sample" style="background:var(--sand)"><div class="wrap two">
- <div><div class="kick">Read a page</div><h2>This is how the book talks.</h2><p class="note">From Chapter 4, Stay inside the rules.</p></div>
- <div class="excerpt">
-  <p>In 1974 the council inspected one of my buildings in Kensington. The inspector found a fire door that did not close properly. I fixed it that afternoon.</p>
-  <p>The landlord three doors down had six fire doors like that, ignored the letter, and lost his licence to let the whole building.</p>
-  <p>YouTube has inspectors too. They all ask the same question: <b>is this channel adding something, or just filling the street with rubbish?</b></p>
-  <p class="rule">The Inspection Rule: inspect your own building every month, harder than YouTube ever will.</p>
- </div>
-</div></section>
-
-<section><div class="wrap two">
- <div><div class="kick">Is it for you?</div><h2>Yes, if...</h2>
-  <ul class="ticks">
-   <li>you want a YouTube channel but hate being on camera</li>
-   <li>you're happy to work a few hours a week, for months</li>
-   <li>you want the real rules, not hype</li>
-  </ul></div>
- <div><div class="kick" style="color:#9A3B2E">Not for you if...</div><h2>No, if...</h2>
-  <ul class="ticks no">
-   <li>you want money by Friday</li>
-   <li>you want to post 20 copy-paste AI videos a day</li>
-   <li>you won't fill in a single worksheet</li>
-  </ul></div>
-</div></section>
-
-<section id="about"><div class="wrap about">
- <div class="ph"><img src="letter.jpg" alt="Grandma Margaux with a cup of tea in an emerald silk robe" loading="lazy"></div>
+<section class="book m" id="men"><div class="wrap two">
  <div>
-  <div class="kick">About Margaux</div><h2>99, and still collecting the rent.</h2>
-  <p>Born in London in 1927. A switchboard girl at 17. A bomb-damaged house in 1952, bought with eight years of tips. Twelve buildings by 1965.</p>
-  <p>Her great-grandson showed her a YouTube channel that earns while he sleeps. She said: "Darling, that's a building. Let me show you how to run one."</p>
-  <div class="sig">Margaux</div>
-  <p class="note">Margaux is an AI character and her story is fiction. The method, rules, prices and sources in the book are real, checked in November 2026.</p>
+  <div class="k">For men · Say Hello</div>
+  <h2>Swipe, swipe, swipe. Nothing.</h2>
+  <ul class="pain"><li>500 swipes, 3 matches, 0 dates</li><li>You see a woman you like, and you freeze</li><li>One "no" ruins your whole week</li></ul>
+  <p class="whatif">What if you could just say hello, anywhere, in 3 seconds, and keep your dignity whatever she says?</p>
+  <ul class="pain gain"><li>The Three-Second Hello, on one page</li><li>What to say in shops, parks, dog parks and on the beach</li><li>10 signs she's only wasting your time</li><li>From her number to a real date</li></ul>
+  <div class="price"><a class="btn buy" href="https://whop.com/grandma-margaux/say-hello-dating-field-guide-for-men/">Get Say Hello · $299</a><a class="btn ghost" href="https://whop.com/grandma-margaux/say-hello-free-intro-men/">Read 3 chapters free</a></div>
+  <p class="small">13 chapters · 7 bonuses (50 openers, text playbook, 30-day tracker and more) · 67 pages</p>
  </div>
+ <div class="inside"><img src="say-hello-inside.jpg" alt="Pages from the Say Hello book"></div>
 </div></section>
 
-<section id="buy" style="background:var(--sand)"><div class="wrap">
- <div class="onecard">
-  <div class="kick">The Digital Landlord</div>
-  <h2>Everything. One price.</h2>
-  <ul>
-   <li><span class="y">✓</span>12 chapters, from first click to first sponsor</li>
-   <li><span class="y">✓</span>The 20-question rules check</li>
-   <li><span class="y">✓</span>Real tool prices and sources, dated</li>
-   <li><span class="y">✓</span>6 bonuses, including the 90-day sprint</li>
-   <li><span class="y">✓</span>Fill-in pages in every chapter</li>
-   <li><span class="y">✓</span>One payment. Yours to keep.</li>
-  </ul>
-  <div class="price"><b>$299.99</b></div>
-  <a class="btn gold" href="https://whop.com/grandma-margaux/digital-landlord-book/" target="_blank" rel="noopener">Get The Digital Landlord →</a>
-  <p class="fine">Prices in USD. Tax, if any, is added at checkout. Secure checkout by Whop, merchant of record.</p>
+<section class="book w" id="women"><div class="wrap two">
+ <div>
+  <div class="k">For women · Worth Keeping</div>
+  <h2>Where are all the good men?</h2>
+  <ul class="pain"><li>The apps keep showing you the wrong men</li><li>He was lovely for 3 weeks, then he vanished</li><li>You wonder if good men still exist</li></ul>
+  <p class="whatif">What if you could tell a boy from a man in 3 dates, before he breaks your heart?</p>
+  <ul class="pain gain"><li>10 early signs of a boy</li><li>What a good man really looks like (not his bank balance)</li><li>The small things good men treasure</li><li>The 12-question Keeper Test</li></ul>
+  <div class="price"><a class="btn buy" href="https://whop.com/grandma-margaux/worth-keeping-dating-field-guide-for-women/">Get Worth Keeping · $299</a><a class="btn ghost" href="https://whop.com/grandma-margaux/worth-keeping-free-intro-women/">Read 3 chapters free</a></div>
+  <p class="small">12 chapters · 7 bonuses (Keeper scorecard, text decoder, exit scripts and more) · 58 pages</p>
+ </div>
+ <div class="inside"><img src="worth-keeping-inside.jpg" alt="Pages from the Worth Keeping book"></div>
+</div></section>
+
+<section class="me"><div class="wrap two">
+ <div><img src="letter.jpg" alt="Grandma Margaux with a cup of tea"></div>
+ <div>
+  <div class="k" style="color:var(--gold)">Why listen to a grandma?</div>
+  <h2>I met my husband at a bus stop in 1949.</h2>
+  <p>It was raining. He had an umbrella. Nobody ranked us, nobody showed me 400 other men first. We were married 51 years.</p>
+  <p>I've watched people fall in love for 80 years: in dance halls, by letter, by phone, and now through a screen. The tools change. People don't. Everyone still wants someone kind who stays.</p>
+  <p>Good partners are out there, darling. They're just not the loudest ones on your phone.</p>
+  <div class="sig">Margaux</div>
+  <p class="small">Margaux is an AI character and her life story is fiction. The advice and the research in the books are real.</p>
  </div>
 </div></section>
 
 <section><div class="wrap">
- <div class="kick">After you pay</div><h2>Three steps.</h2>
- <div class="steps">
-  <div><div class="num">1</div><h3>Pay</h3><p>Card or Apple Pay through Whop. One payment. No subscription.</p></div>
-  <div><div class="num">2</div><h3>Get it</h3><p>Your PDF is in your Whop account straight away. Whop emails you the link too.</p></div>
-  <div><div class="num">3</div><h3>Start</h3><p>Read Chapter 1 tonight. Pick your street tomorrow.</p></div>
+ <div class="k" style="color:var(--gold);text-align:center">It's not just you</div>
+ <h2 style="text-align:center;font-size:clamp(30px,4vw,42px);margin-top:10px">The numbers say the apps are tiring everyone out.</h2>
+ <div class="facts">
+  <div class="fact"><b>78%</b><span>of US dating-app users feel worn out by the apps, at least some of the time.</span><br><a href="https://scienceblog.com/t-dating-app-burnout-loneliness-predictors/">Forbes Health / OnePoll, 2024</a></div>
+  <div class="fact"><b>1 in 8</b><span>single women say an app is how they'd like to meet someone. Most prefer real life.</span><br><a href="https://www.sexandpsychology.com/blog/2025/12/24/the-state-of-dating-entering-2026/">Sex and Psychology survey, 2025</a></div>
+  <div class="fact"><b>#1</b><span>Kindness tops what men and women want in a partner, above looks and money.</span><br><a href="https://spsp.org/news-center/character-context-blog/what-do-men-and-women-want-mate">45-country study, SPSP</a></div>
  </div>
 </div></section>
 
-<section id="faq" style="padding-top:10px"><div class="wrap faq">
- <div class="kick">Questions</div><h2>Q&amp;A</h2>
- <details><summary>Do I need to show my face?</summary><p>No. Not once. The whole book is about channels with no face, using AI voices and pictures, or your own voice if you like.</p></details>
- <details><summary>Do I need to know how to edit videos?</summary><p>No. Chapter 7 shows you how AI tools do the editing chores. You only make the choices.</p></details>
- <details><summary>Will I make money?</summary><p>We can't promise that, and nobody honest can. There are no income screenshots in this book. You get the method, the rules and a ledger to track your own real numbers.</p></details>
- <details><summary>Doesn't YouTube ban AI channels?</summary><p>No. YouTube allows AI. It refuses to pay for low-effort, copy-paste videos. Chapter 4 shows you exactly where that line is.</p></details>
- <details><summary>How much do the tools cost?</summary><p>You can start with free plans. Chapter 6 lists real prices for each tool, checked in November 2026, so you can choose your own budget.</p></details>
- <details><summary>How much time does it take?</summary><p>Your first video will be slow. By your third, it's much faster. Expect a few hours a week, for months. It's a building, not a lottery ticket.</p></details>
- <details><summary>Is it in English?</summary><p>Yes, plain English. Short sentences. No jargon without an explanation.</p></details>
- <details><summary>Can I get a refund?</summary><p>It's an instant digital download. At checkout you agree the download starts straight away, which ends the 14-day withdrawal right for digital content. If a file is faulty or doesn't arrive, message us and we'll put it right. See the <a href="terms.html">Terms</a>.</p></details>
- <details><summary>I bought The Self-Made Society. What happens to it?</summary><p>Nothing changes. You keep your edition and your access in your Whop account.</p></details>
- <details><summary>Who is Margaux?</summary><p>An AI character, made with AI image and voice tools. Her story is fiction. The lessons are not.</p></details>
+<section class="faq" id="faq" style="padding-top:20px"><div class="wrap" style="max-width:820px">
+ <h2 style="font-size:36px;margin-bottom:22px;text-align:center">Questions</h2>
+ <details><summary>What do I actually get?</summary><p>A PDF book you can read on your phone or print. Say Hello has 13 chapters and 7 bonuses. Worth Keeping has 12 chapters and 7 bonuses. Each chapter ends with 3 small jobs you can do the same day.</p></details>
+ <details><summary>Can I read some first?</summary><p>Yes. The first 3 chapters of each book are free. Click "Read 3 chapters free" above.</p></details>
+ <details><summary>Is it a subscription?</summary><p>No. You pay once, $299, and the book is yours to keep.</p></details>
+ <details><summary>Are these pick-up tricks?</summary><p>No. No lines, no games, no manipulation. The books teach courage, manners and how to read people. No sentence makes anyone like you. These books make you easier to say yes to.</p></details>
+ <details><summary>Do I have to delete my dating apps?</summary><p>No. Many couples meet online. The books just show you not to make an app your only door, and how to meet people in real life too.</p></details>
+ <details><summary>Will this get me a partner?</summary><p>Nobody can promise you love, and anyone who does is selling something. The books give you a clear plan and small daily steps. The rest is up to you, and to luck.</p></details>
+ <details><summary>Who is Grandma Margaux?</summary><p>Margaux is an AI character, a 99-year-old Englishwoman. Her story is fiction. The advice is practical and the research is real, with sources at the back of each book.</p></details>
+ <details><summary>What if a relationship feels unsafe?</summary><p>Please talk to someone. UK: Refuge 0808 2000 247 or the Men's Advice Line 0808 801 0327. US: National Domestic Violence Hotline 1-800-799-7233. In an emergency call 999 (UK) or 911 (US).</p></details>
+ <details><summary>How do I get help with my order?</summary><p>Payments and downloads go through Whop. Message us through the Whop page of your book and we'll help.</p></details>
 </div></section>
 
-<section class="final" style="padding-top:20px"><div class="wrap">
- <p class="quote">"Nobody gave me a building, darling. I bought a small ugly one and kept a careful ledger. Start there."</p>
- <a class="btn gold" href="#buy">Get The Digital Landlord →</a>
-</div></section>
-
-<footer><div class="wrap">
- <div class="cols">
-  <div><p><b>Educational publication.</b> The Digital Landlord is general education. It is not financial, investment, tax or legal advice and is not tailored to your circumstances.</p>
-  <p><b>No result is promised.</b> The book contains no income claims. Examples are illustrations, not a guarantee of income or any other outcome. YouTube, Instagram and TikTok are trademarks of their owners; this book is not made or endorsed by them.</p></div>
-  <div><p><b>Delivery.</b> PDF download in your Whop account straight after payment; Whop also emails you the link. Whop is merchant of record; their terms also apply.</p>
-  <p><b>Copyright.</b> Personal licence only. No copying, resale or sharing.</p>
-  <p><b>Margaux is an AI character.</b> Contact: <a href="https://instagram.com/grandma.margaux" target="_blank" rel="noopener">@grandma.margaux</a></p></div>
- </div>
- <div class="legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Sale</a><span>© 2026 Grandma Margaux · The Digital Landlord</span></div>
+<footer><div class="wrap row">
+ <div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Sale</a></div>
+ <div>© 2026 Grandma Margaux. Education, not therapy or professional advice.</div>
 </div></footer>
 </body>
 </html>
